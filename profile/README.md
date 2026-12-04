@@ -59,7 +59,7 @@ One limit to know in 0.2.0: when a sync reaches the present, `data sync` stores 
 | PostgreSQL as a second storage backend, with SQLite staying the default | **Landed.** Every command runs on either store, with a verified SQLite → PostgreSQL migration and CI against PostgreSQL 16, 17 and 18. Container images are still to come. |
 | Remote backtests and market data on a QuantForge server you run | **In progress.** The server serves candle history over HTTP and queues backtest jobs in sandboxed workers. Jobs cannot run a strategy yet, and live streaming is still ahead. |
 | Strategies written in Python and run by the Rust core | **Groundwork.** The strategy boundary is plain data, and the backtest engine is a library API. The Python package is not built yet. |
-| Bybit alongside Binance | **Groundwork.** Exchanges sit behind connector ports with a shared conformance suite. The Bybit adapter is not built yet. |
+| Binance USDT-M and COIN-M perpetual futures, alongside Spot | **Groundwork.** Exchanges sit behind connector ports with a shared conformance suite, and the futures ports are in. The futures adapters are not built yet. |
 | Automation from your own TradingView alerts, on perpetual futures | **Designed.** [ADR 0002](https://github.com/quantforge-rs/quantforge/blob/main/docs/adr/0002-automation-architecture.md) fixes the architecture, and the futures types and ports are in. Execution is not built yet. |
 | Stricter live runs | **Landed.** Going live asks for a typed `yes`, a resumed run must match its market, strategy and mode, and dry-run applies the same pre-trade checks as live. |
 
