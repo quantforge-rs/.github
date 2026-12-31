@@ -9,6 +9,7 @@
 <p>
   <a href="https://quantforge.rs"><img src="https://img.shields.io/badge/quantforge.rs-AD521D?style=for-the-badge&logo=rust&logoColor=white" alt="quantforge.rs" /></a>
   <a href="https://quantforge.rs/start-here"><img src="https://img.shields.io/badge/Start_Here-30353C?style=for-the-badge" alt="Start Here: run QuantForge in 5 minutes" /></a>
+  <a href="https://docs.quantforge.rs"><img src="https://img.shields.io/badge/Docs-30353C?style=for-the-badge" alt="Documentation: docs.quantforge.rs" /></a>
   <a href="https://quantforge.rs/contact"><img src="https://img.shields.io/badge/Contact-30353C?style=for-the-badge" alt="Contact" /></a>
 </p>
 <p>
@@ -32,7 +33,7 @@ There is no UI. The CLI is the product.
 
 <div align="center">
 
-**[quantforge.rs](https://quantforge.rs)** · **[docs.rs](https://docs.rs/quantforge)** · `cargo install quantforge`
+**[quantforge.rs](https://quantforge.rs)** · **[docs.quantforge.rs](https://docs.quantforge.rs)** · **[docs.rs](https://docs.rs/quantforge)** · `cargo install quantforge`
 
 <sub>Engineering software. Not investment advice, and no promise of profit.</sub>
 
@@ -95,7 +96,7 @@ quantforge trade run --symbol BTCUSDT --interval 1m --fast 20 --slow 50 --mode d
 
 | Repo | Lang | What it does | Links |
 |---|---|---|---|
-| [`quantforge`](https://github.com/quantforge-rs/quantforge) | Rust | the framework — data ingestion, deterministic backtests and guarded live trading in one CLI | [crates.io](https://crates.io/crates/quantforge) · [docs.rs](https://docs.rs/quantforge) |
+| [`quantforge`](https://github.com/quantforge-rs/quantforge) | Rust | the framework — data ingestion, deterministic backtests and guarded live trading in one CLI | [docs](https://docs.quantforge.rs) · [crates.io](https://crates.io/crates/quantforge) · [docs.rs](https://docs.rs/quantforge) |
 
 <hr/>
 
